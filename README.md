@@ -9,25 +9,36 @@ Vision-Language Chat AI is an interactive application that combines computer vis
 Upload an image and chat with it — just like ChatGPT, but with vision.
 
 🎯 Key Features
+
 💬 ChatGPT-style UI (interactive conversation)
+
 🖼️ Image Understanding
+
 🧠 Caption Generation (BLIP)
+
 ❓ Visual Question Answering
+
 🤖 Advanced Reasoning (LLaVA API)
+
 🔁 Conversation Memory
+
 ⚡ Real-time Responses
+
 🧠 Models & Tech
 BLIP (Bootstrapping Language-Image Pretraining) – by Salesforce
 LLaVA (Vision + LLM reasoning)
 Powered by Hugging Face Transformers
+
 🛠️ Tech Stack
 Python
 PyTorch
 Streamlit
 HuggingFace Transformers
 REST APIs
+
 📸 Demo
 <img width="571" height="212" alt="Screenshot 1" src="https://github.com/user-attachments/assets/7e095a99-d578-43ea-a11d-b68d4896fbe9" />
+
 <img width="581" height="215" alt="Screenshot 2" src="https://github.com/user-attachments/assets/9627976e-48e2-48c5-b737-cf279a1ac940" />
 
 🚀 How It Works
