@@ -61,18 +61,27 @@ pip install -r requirements.txt
 streamlit run app.py
 
 💡 Example Queries
+
 “What is happening in this image?”
+
 “Describe this scene in detail”
+
 “What objects are visible?”
+
 “Is this indoor or outdoor?”
 
 🧪 Challenges & Learnings
+
 Handling large model inference locally
+
 Managing API constraints (payload limits, latency)
+
 Improving output using prompt engineering + decoding strategies
+
 Building a stateful chat interface in Streamlit
 
 🚧 Future Roadmap
+
 🔥 Edge AI deployment (NVIDIA Jetson)
 🎥 Real-time webcam support
 🧠 Fine-tuned multimodal models
