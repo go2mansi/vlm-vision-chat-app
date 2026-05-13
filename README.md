@@ -34,32 +34,41 @@ REST APIs
 User uploads an image
 Image is processed via BLIP model
 User asks questions in chat format
+
 System:
 Uses BLIP for caption + QA
 Uses LLaVA API for advanced reasoning
 Response displayed in chat UI
+
+
 ⚙️ Installation
 git clone https://github.com/yourusername/vlm-vision-chat-app.git
 cd vlm-vision-chat-app
 pip install -r requirements.txt
+
 ▶️ Run the App
 streamlit run app.py
+
 💡 Example Queries
 “What is happening in this image?”
 “Describe this scene in detail”
 “What objects are visible?”
 “Is this indoor or outdoor?”
+
 🧪 Challenges & Learnings
 Handling large model inference locally
 Managing API constraints (payload limits, latency)
 Improving output using prompt engineering + decoding strategies
 Building a stateful chat interface in Streamlit
+
 🚧 Future Roadmap
 🔥 Edge AI deployment (NVIDIA Jetson)
 🎥 Real-time webcam support
 🧠 Fine-tuned multimodal models
 ⚡ ONNX / TensorRT optimization
 🌐 Cloud deployment
+
+
 📬 Contact
 LinkedIn: [(https://www.linkedin.com/in/go2mansirajput)]
 Email: [mansiworkinghere@gmail.com]
