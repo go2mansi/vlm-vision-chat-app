@@ -53,8 +53,11 @@ Response displayed in chat UI
 
 
 ⚙️ Installation
-git clone https://github.com/yourusername/vlm-vision-chat-app.git
+
+git clone https://github.com/go2mansi/vlm-vision-chat-app.git
+
 cd vlm-vision-chat-app
+
 pip install -r requirements.txt
 
 ▶️ Run the App
